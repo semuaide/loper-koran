@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "game": "kancil-rimba",
+  "levels": [
+    {
+      "id": 1,
+      "name": "Gerbang Lumut",
+      "theme": "candi-lumut",
+      "difficulty": "mudah",
+      "camera": "behind",
+      "seed": 1001,
+      "timeLimitSec": null,
+      "objectives": [
+        { "type": "reach_goal", "target": 1 }
+      ],
+      "stars": [
+        { "type": "complete" },
+        { "type": "break_crates_percent", "value": 80 },
+        { "type": "collect", "item": "kristal", "value": 3 }
+      ],
+      "spawn": [0, 0, 0],
+      "checkpoints": [[0, 0, -40]],
+      "layout": {
+        "segments": [
+          { "type": "jalur_lurus", "length": 10 },
+          { "type": "jurang", "length": 3 }
+        ]
+      },
+      "entities": [
+        { "type": "peti_buah", "position": [0, 0, -8] },
+        { "type": "kumbang_lumut", "position": [1, 0, -15] }
+      ],
+      "waves": [],
+      "boss": null,
+      "powerups": ["magnet_kacang"],
+      "rewards": { "coins": 170, "bookId": null },
+      "rules": {}
+    }
+  ]
+}
