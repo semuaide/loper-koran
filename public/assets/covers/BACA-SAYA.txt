@@ -1,0 +1,4 @@
+Taruh sampul asli di folder ini dengan nama <id-buku>.webp, .jpg, atau .png.
+Contoh: laskar-pelangi.webp
+ID buku ada di src/data/books.json. Setelah build ulang, sampul langsung dipakai.
+Bisa juga mengisi bidang "cover" di books.json dengan path relatif, misalnya "assets/covers/nama.webp".
